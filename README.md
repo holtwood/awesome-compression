@@ -1,8 +1,8 @@
 # Awesome Compression [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-精选数据压缩（无损）算法、库、工具与学习资源，主要面向中文社区。
+一份面向中文读者的无损数据压缩资源清单：算法库、研究实现、工具、基准测试、格式规范和学习资料。
 
-本仓库同时提供配套的中文文档站与可运行的 C++ 示例，见「本仓库配套内容」一节。
+仓库本身不是压缩库。除了清单，这里还维护一个中文文档站和一组可运行的 C++17 示例，见文末「本仓库配套内容」。
 
 ## Contents
 
@@ -29,9 +29,9 @@
 ### C / C++
 
 - [Zstandard (zstd)](https://github.com/facebook/zstd) - 工业级无损压缩算法（RFC 8878），压缩率与速度覆盖 1-22 级宽光谱调节，附命令行工具，被 Linux 内核、MySQL、RocksDB 等广泛集成.
-- [LZ4](https://github.com/lz4/lz4) - 以极致解压速度著称的块压缩算法，广泛用于实时场景（Kafka、ClickHouse、RocksDB 等）.
+- [LZ4](https://github.com/lz4/lz4) - 解压速度很快的块压缩算法，广泛用于实时场景（Kafka、ClickHouse、RocksDB 等）.
 - [zlib](https://github.com/madler/zlib) - DEFLATE 的事实标准实现，gzip/zlib 格式的基础.
-- [zlib-ng](https://github.com/zlib-ng/zlib-ng) - 采用 SIMD 指令的现代化分支，大幅提升性能.
+- [zlib-ng](https://github.com/zlib-ng/zlib-ng) - 使用 SIMD 指令优化的分支，性能更好.
 - [zlib (Cloudflare fork)](https://github.com/cloudflare/zlib) - Cloudflare 维护的 zlib 优化分支，针对 Web 场景优化.
 - [Brotli](https://github.com/google/brotli) - 谷歌推出的高压缩率算法（RFC 7932），内置预训练字典，适合 Web 内容.
 - [Snappy](https://github.com/google/snappy) - 谷歌出品的高吞吐压缩库，压缩率低但极快，广泛用于大数据生态（Kafka、Parquet 等）.
@@ -116,7 +116,7 @@
 - [pigz](https://github.com/madler/pigz) - 并行 gzip 实现，充分利用多核.
 - [lzip](https://lzip.nongnu.org/) - 面向数据恢复的 LZMA 压缩工具（含 lziprecover）.
 - [Efficient Compression Tool (ECT)](https://github.com/fhanau/Efficient-Compression-Tool) - 高性能文件优化器（PNG/JPEG/ZIP 等）.
-- [oxipng](https://github.com/shssoichiro/oxipng) - Rust 编写的高效 PNG 优化器.
+- [oxipng](https://github.com/shssoichiro/oxipng) - Rust 编写的 PNG 优化器.
 - [precomp](https://github.com/schnaader/precomp-cpp) - 对已压缩文件（ZIP/JPEG/PDF 等）进行再压缩.
 - [UPX](https://github.com/upx/upx) - 可执行文件压缩器.
 - [bsdiff](https://github.com/mendsley/bsdiff) - 二进制差分压缩，常用于软件增量更新.
